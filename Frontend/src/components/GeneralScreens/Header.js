@@ -38,8 +38,7 @@ const Header = () => {
 
                 <Link to="/" className="logo">
                     <h5>
-                        MERN BLOG
-
+                        BLOGAPP
                     </h5>
                 </Link>
                 <SearchForm />

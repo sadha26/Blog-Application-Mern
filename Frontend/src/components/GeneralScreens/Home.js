@@ -47,7 +47,9 @@ const Home = () => {
         setLoading(false)
       }
       catch (error) {
-        setLoading(true)
+        console.error('Error fetching stories:', error);
+        setLoading(false)
+        setStories([])
       }
     }
     getStories()
